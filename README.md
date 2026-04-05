@@ -18,7 +18,7 @@ Improved operational efficiency in retail stores
 
 🛠️ Tech Stack (Example – modify based on yours)
 
-Microcontroller (Arduino / ESP32 / Raspberry Pi)
+Microcontroller (Arduino /  nodemcu /ESP8266)
 
 Load Cell / Ultrasonic / IR Sensors
 
